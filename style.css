@@ -1,0 +1,482 @@
+:root {
+    --emerald: #043927;
+    --gold: #c5a059;
+    --cream: #fdfaf6;
+    --white: #ffffff;
+}
+html {
+    scroll-behavior: smooth;
+}
+body {
+
+    font-family: 'Georgia', serif;
+    background-color:var(--emerald);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+   
+}
+
+.container {
+    width: 100%;
+    max-width: 750px; /* Slightly wider to accommodate side-by-side */
+    background: var(--white);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+/* --- THE SIDE-BY-SIDE HERO SECTION --- */
+.hero {
+    display: flex;             /* This puts left and right side-by-side */
+    flex-direction: row;      /* Forces them to stay as opposites */
+    align-items: stretch;      /* Makes both sides the same height */
+    border-bottom: 3px solid var(--gold);
+    min-height: 400px;         /* Adjust this height to your liking */
+    overflow: hidden;
+}
+
+.hero-left {
+    flex: 1;                   /* Takes up 50% of the space */
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;   /* Centers text vertically */
+    background: var(--white);
+}
+
+.hero-right {
+    flex: 1;                   /* Takes up the other 50% */
+    position: relative;
+    background-color: var(--emerald);
+}
+
+/* This makes sure your actual <img> tag fills the box correctly */
+#img, #img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;         /* This crops the photo to fit without stretching it */
+    display: block;
+}
+
+/* Countdown Styling - Keeping it clean and aligned */
+.countdown-timer {
+    display: flex;
+    gap: 8px;
+    margin-top: 20px;
+}
+
+.time-box {
+    background: var(--cream);
+    border: 1px solid var(--gold);
+    padding: 8px;
+    text-align: center;
+    flex: 1;                  /* Makes boxes equal width */
+    min-width: 50px;
+}
+
+.time-box span {
+    display: block;
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: var(--emerald);
+}
+
+.time-box small {
+    font-size: 0.6rem;
+    color: var(--gold);
+    text-transform: uppercase;
+}
+
+/* Bottom Sections */
+.details { padding: 20px; text-align: center; }
+.event-container { display: flex; gap: 10px; padding: 15px; }
+.event-card {
+    flex: 1;
+    background: var(--emerald);
+    color: white;
+    padding: 15px;
+    font-size: 0.8rem;
+    border-radius: 4px;
+    text-align: center;
+}
+.footer{
+    margin-top: 200px;
+}
+#xxx{
+    color: var(--gold);
+    font-style: italic;
+}
+#event-toast {
+    background: var(--gold);
+    color: white;
+    padding: 20px;
+    font-size: 0.9rem;
+    border-radius: 8px;
+    text-align: center;
+    max-width: 500px; /* Instead of fixed width */
+    margin: 30px auto; /* Centers it perfectly */
+    line-height: 1.6;
+    box-shadow: 0 4px 15px rgba(197, 160, 89, 0.3);
+}
+.box1,
+.box2,
+.box3{
+    width: 80px;
+    height: 40px;
+    border-radius: 6px;
+    margin-bottom: 5px;
+}
+
+.box1{
+    background-color: var(--emerald);
+}
+
+.box2{
+    background-color: var(--gold);
+}
+
+.box3{
+    background-color: var(--white);
+    border: 1px solid #ccc;
+}
+#COLOURS-SECTION h3{
+    text-align: center;
+    margin-top: 20px;
+    color: var(--emerald);
+    text-decoration: solid underline var(--gold) 2px;
+}
+#COLOURS-SECTION p{
+    text-align: center;
+    margin-top: 20px;
+    color: var(--emerald);
+    text-decoration: solid;
+}
+#COLOURS{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    margin-top: 20px;
+}
+.color-item{
+    text-align: center;
+    font-size: 0.8rem;
+}
+
+.story-slideshow{
+    margin-top:20px;
+    display:flex;
+    justify-content:center;
+}
+
+.story-slideshow img{
+    width:220px;
+    height:220px;
+    object-fit:cover;
+    border-radius:12px;
+    border:3px solid var(--gold);
+}
+#storyImage {
+    transition: opacity 0.5s ease-in-out;
+}
+.map-btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 8px 12px;
+    background-color: var(--gold); /* Your beautiful gold color */
+    color: var(--white);
+    text-decoration: none;
+    border-radius: 4px;
+    font-size: 0.75rem;
+    font-weight: bold;
+    transition: background 0.3s ease;
+    border: 1px solid transparent;
+}
+
+.map-btn:hover {
+    background-color: transparent;
+    border: 1px solid var(--gold);
+    color: var(--gold);
+}
+.goodwill {
+    text-align: center;
+    padding: 40px 20px;
+    background: var(--cream);
+    margin-top: 40px;
+}
+
+.whatsapp-btn {
+    display: inline-block;
+    background-color: #25D366; /* WhatsApp Green */
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+    margin-top: 15px;
+    transition: transform 0.3s ease;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.whatsapp-btn:hover {
+    transform: scale(1.05);
+    background-color: #128C7E;
+}
+h1 {
+    font-size: 2.5rem;
+    color: var(--emerald);
+    margin: 10px 0;
+    line-height: 1.1;
+}
+.status-tag {
+    background: var(--emerald);
+    color: white;
+    display: inline-block;
+    padding: 5px 15px;
+    font-size: 0.7rem;
+    letter-spacing: 1px;
+    border-radius: 20px;
+    margin-bottom: 20px;
+}
+.form-btn{
+background: var(--gold);
+color: white;
+padding: 10px 20px;
+border: none;
+border-radius: 6px;
+cursor: pointer;
+margin-top: 15px;
+}
+#support{
+    background: var(--cream);
+    padding: 40px 20px;
+    text-align: center;
+    border-top: 2px solid var(--gold);
+    margin-top: 40px;
+}
+#support h2{
+    color: var(--emerald);
+    font-size: 1.5rem;
+    margin-bottom: 5px;
+}
+#support h3{
+    color: var(--gold);
+    font-size: 1rem;
+    margin-bottom: 20px;
+}
+#support p{
+    font-size: 0.9rem;
+    color: #eae6e6;
+}
+.account-slider{
+display:flex;
+overflow-x:auto;
+gap:20px;
+padding:20px;
+scroll-snap-type:x mandatory;
+}
+
+.account-card{
+min-width:220px;
+background:var(--emerald);
+color:white;
+padding:20px;
+border-radius:10px;
+scroll-snap-align:start;
+box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+.account-card:hover{
+    transform: translateY(-5px);
+}
+.account-card h4{
+    color: var(--gold);
+    margin-bottom: 10px;
+}
+.account-card p{
+    font-size: 0.85rem;
+    margin: 4px 0;
+}
+.account-slider::-webkit-scrollbar{
+    display:none;
+}
+/* The Card Animation */
+@keyframes autoHover {
+    0%, 100% {
+        transform: translateY(0);
+        box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        border-color: var(--gold);
+    }
+    50% {
+        transform: translateY(-10px);
+        box-shadow: 0 15px 30px rgba(197, 160, 89, 0.4);
+        border-color: var(--white);
+    }
+}
+
+.account-card {
+    min-width: 220px;
+    background: var(--emerald);
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+    scroll-snap-align: start;
+    border: 1px solid var(--gold);
+    
+    /* Apply the animation */
+    animation: autoHover 3s infinite ease-in-out;
+}
+
+/* Stagger the cards so they don't move at the same time */
+.account-card:nth-child(1) { animation-delay: 0s; }
+.account-card:nth-child(2) { animation-delay: 1s; }
+.account-card:nth-child(3) { animation-delay: 2s; }
+
+/* Optional: Stop animation if the user actually hovers with a mouse */
+.account-card:hover {
+    animation-play-state: paused;
+    background-color: #064d35; /* Slightly lighter emerald */
+}
+.wedding-footer {
+    background-color: #032b1d; /* Darker Emerald for contrast */
+    color: var(--white);
+    padding: 60px 20px 30px 20px;
+    margin-top: 50px;
+    text-align: center;
+    border-top: 3px solid var(--gold);
+}
+
+.footer-names {
+    font-family: 'Georgia', serif;
+    font-size: 1.8rem;
+    color: var(--gold);
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.footer-quote {
+    font-style: italic;
+    font-size: 0.9rem;
+    opacity: 0.8;
+    margin-bottom: 30px;
+}
+
+.footer-links {
+    margin-bottom: 30px;
+}
+
+.footer-links a {
+    color: var(--white);
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: color 0.3s;
+}
+
+.footer-links a:hover {
+    color: var(--gold);
+}
+
+.footer-divider {
+    width: 60px;
+    border: 0.5px solid var(--gold);
+    margin: 0 auto 30px auto;
+    opacity: 0.5;
+}
+
+.footer-bottom {
+    font-size: 0.75rem;
+    opacity: 0.7;
+    line-height: 1.8;
+}
+
+.made-with i {
+    color: #e74c3c; /* A soft red for the heart */
+    margin: 0 3px;
+    animation: heartBeat 1.5s infinite;
+}
+/* --- Footer Styling --- */
+.wedding-footer {
+    background-color: #022b1d;
+    color: var(--white);
+    padding: 60px 20px 40px 20px;
+    margin-top: 60px;
+    text-align: center;
+    border-top: 4px solid var(--gold);
+}
+
+.footer-names {
+    font-family: 'Georgia', serif;
+    font-size: 2rem;
+    color: var(--gold);
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.footer-quote {
+    font-style: italic;
+    font-size: 0.9rem;
+    color: var(--cream);
+    margin-bottom: 30px;
+}
+
+.footer-links a {
+    color: var(--white);
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+}
+
+.footer-links a:hover {
+    color: var(--gold);
+}
+
+.footer-divider {
+    width: 80px;
+    border: 0.5px solid var(--gold);
+    margin: 30px auto;
+    opacity: 0.4;
+}
+
+/* Developer Credit Styling */
+.dev-credit {
+    margin-top: 10px;
+    font-size: 0.7rem;
+    letter-spacing: 1px;
+    opacity: 0.6;
+}
+
+.dev-credit strong {
+    color: var(--gold);
+}
+/* Optional: Subtle heart beat animation */
+@keyframes heartBeat {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.2); }
+    100% { transform: scale(1); }
+}
+
+@media (max-width:600px){
+
+.hero{
+    flex-direction: column;
+}
+
+.hero-left{
+    text-align:center;
+}
+
+.hero-right{
+    height:250px;
+}
+
+.event-container{
+    flex-direction:column;
+}
+
+}
